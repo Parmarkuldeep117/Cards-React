@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.parent {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 20px;
+}
+
+.card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, rgb(153, 153, 238), rgb(237, 210, 160), rgb(97, 97, 176));
+    width: 25vw;
+    height: 50vh;
+    border-radius: 20%;
+    padding: 10px;
+    transition: all 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.box {
+    background-color: white;
+    border-radius: 20%;
+    height: 30vh;
+    width: 100%;
+    margin-top: 15vh;
+    padding: 10px;
+}
+
+.top {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 10px;
+    height: 40%;
+}
+
+.image {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-color: rgb(236, 230, 230);
+    overflow: hidden;
+    position: relative;
+    bottom: 30px;
+}
+
+.image img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.texts {
+    font-size: large;
+    margin-top: 10px;
+}
+
+.spans {
+    display: flex;
+    gap: 10px;
+    font-size: small;
+    margin-top: 5px;
+}
+
+.write,
+.Gold {
+    background: #fde6e6;
+    padding: 5px;
+    border-radius: 0.5rem;
+}
+
+.mid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 5px 10px;
+    font-size: 0.9rem;
+}
+
+.bottom {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 40%;
+}
+
+.btns{
+    display: flex;
+}
+button {
+    cursor: pointer;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+.follow {
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    justify-content: space-evenly;
+    width: 40%;
+    height: 60%;
+    padding: 10px;
+}
+
+.Msg,
+.ring {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #fff;
+}
+
+/* 🧩 RESPONSIVENESS */
+@media (max-width: 1024px) {
+    .card {
+        width: 40vw;
+        height: 45vh;
+    }
+
+    .box {
+        width: 90%;
+    }
+}
+
+@media (max-width: 768px) {
+    .card {
+        width: 80vw;
+        height: auto;
+        border-radius: 15px;
+    }
+
+    .image {
+        height: 80px;
+        width: 80px;
+    }
+
+    .mid {
+        font-size: 0.85rem;
+    }
+
+    .follow {
+        width: 50%;
+    }
+}
+
+@media (max-width: 480px) {
+    .card {
+        width: 90vw;
+        height: auto;
+        margin: 10px 0;
+        border-radius: 10px;
+    }
+
+    .box {
+        margin-top: 5vh;
+        height: auto;
+    }
+
+    .image {
+        height: 70px;
+        width: 70px;
+    }
+
+    .follow {
+        font-size: 0.8rem;
+    }
+}
